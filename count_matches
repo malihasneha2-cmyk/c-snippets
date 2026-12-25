@@ -1,0 +1,31 @@
+#include <stdio.h>
+
+int main()
+{
+    int n, n1, n2, n3, n4, n5;
+    int count = 0;
+    
+    scanf("%d", &n);
+    scanf("%d %d %d %d %d", &n1, &n2, &n3, &n4, &n5);
+    
+    if (n == n1) {
+        count++;
+    }
+    if (n == n2) {
+        count++;
+    }
+    if (n == n3) {
+        count++;
+    }
+    if (n == n4) {
+        count++;
+    }
+    if (n == n5) {
+        count++;
+    }
+    
+    printf("%d\n", count);
+    
+    return 0;
+}
+
